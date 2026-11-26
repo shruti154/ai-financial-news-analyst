@@ -1,6 +1,6 @@
-import requests
+import os, requests
 
-NEWSAPI_KEY = "65c86ef2b1a2490ebc75e83b43efe1d7"
+NEWSAPI_KEY = os.environ.get("NEWSAPI_KEY")
 
 def fetch_financial_news(query="Federal Reserve OR central bank OR interest rates", language="en", page_size=5):
     url = "https://newsapi.org/v2/everything"
